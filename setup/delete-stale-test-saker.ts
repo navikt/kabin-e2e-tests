@@ -46,9 +46,7 @@ interface Behandling {
 
 /** What remains of a stale behandling after the sweep. */
 type BehandlingResult =
-  | { status: 'gone' | 'deleted' }
-  | { status: 'kept' | 'failed'; fagsakId: string }
-  | { status: 'unknown' };
+  { status: 'gone' | 'deleted' } | { status: 'kept' | 'failed'; fagsakId: string } | { status: 'unknown' };
 
 /**
  * Best-effort deletion of Kabal behandlinger and Klanke saker left behind by earlier test runs.
