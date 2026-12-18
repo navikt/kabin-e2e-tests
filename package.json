@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@navikt/klage-e2e-reporters": "2.1.2",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "date-fns": "4.4.0"
   },
   "devDependencies": {
